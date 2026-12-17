@@ -1,0 +1,23 @@
+# WordPress
+wp-content/*
+
+# Extensions
+!wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/.gitkeep
+!wp-content/plugins/super-infolettre/
+
+# Thèmes
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/.gitkeep
+
+# Environnement local
+.env
+*.log
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
